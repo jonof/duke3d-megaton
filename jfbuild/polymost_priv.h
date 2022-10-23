@@ -16,6 +16,7 @@ typedef struct { unsigned char r, g, b, a; } coltype;
 
 extern long rendmode;
 extern float gtang;
+extern double dxb1[MAXWALLSB], dxb2[MAXWALLSB];
 extern float glox1, gloy1;
 extern double gxyaspect, grhalfxdown10x;
 extern double gcosang, gsinang, gcosang2, gsinang2;
